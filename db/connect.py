@@ -16,3 +16,5 @@ def get_db():
     except Exception:
       conn.rollback()
       raise 
+    finally:
+      conn.close()
